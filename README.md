@@ -39,8 +39,8 @@ A full-stack Mini Kanban Board application built for the **Webbriks Technical As
 
 ## 📦 Project Structure
 
-```
-Webbriks_Technical_Assessment/
+```text
+mini-kanban-board/
 ├── backend/
 │   ├── src/
 │   │   ├── auth/          # Authentication module, JWT strategy & guards
